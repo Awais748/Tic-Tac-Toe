@@ -1,5 +1,5 @@
 import React, { useRef, useState } from "react";
-import "./TicTacToe.css";
+import "./Tictactoe.css";
 import circle_icon from "../assets/circle.png";
 import cross_icon from "../assets/cross.png";
 
